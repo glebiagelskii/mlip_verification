@@ -1,0 +1,58 @@
+[
+ {
+  "scheme": "int8 W8A8",
+  "dims": 12,
+  "delta_A": 0.01,
+  "inputs_inside_calibrated_range": true,
+  "eps_weights_meV": 1.3192667901809887,
+  "input_rounding_term_meV": 402.1633841746779,
+  "hidden_rounding_term_meV": 93.56973702472442,
+  "lattice_rounding_term_meV": 22.692801156203757,
+  "eps_total_meV": 519.7451891457871,
+  "sampled_max_meV": 56.635661128464854,
+  "ratio": 9.176995179183407,
+  "lattice_offset_meV": 16.74034716683792
+ },
+ {
+  "scheme": "int8 W8A8",
+  "dims": 12,
+  "delta_A": 0.02,
+  "inputs_inside_calibrated_range": true,
+  "eps_weights_meV": 3.1851800034371562,
+  "input_rounding_term_meV": 427.68269126828505,
+  "hidden_rounding_term_meV": 93.56973702472442,
+  "lattice_rounding_term_meV": 22.692801156203757,
+  "eps_total_meV": 547.1304094526504,
+  "sampled_max_meV": 58.88836810525877,
+  "ratio": 9.290975910126999,
+  "lattice_offset_meV": 16.74034716683792
+ },
+ {
+  "scheme": "int8 W8A8",
+  "dims": 12,
+  "delta_A": 0.05,
+  "inputs_inside_calibrated_range": true,
+  "eps_weights_meV": 16.641153222003766,
+  "input_rounding_term_meV": 666.2738803151434,
+  "hidden_rounding_term_meV": 93.56973702472442,
+  "lattice_rounding_term_meV": 22.692801156203757,
+  "eps_total_meV": 799.1775717180753,
+  "sampled_max_meV": 68.87213840615125,
+  "ratio": 11.603786236535637,
+  "lattice_offset_meV": 16.74034716683792
+ },
+ {
+  "scheme": "int8 W8A8",
+  "dims": 12,
+  "delta_A": 0.1,
+  "inputs_inside_calibrated_range": false,
+  "eps_weights_meV": 250.2894627313316,
+  "input_rounding_term_meV": 948.750176163484,
+  "hidden_rounding_term_meV": 93.56973702472442,
+  "lattice_rounding_term_meV": 22.692801156203757,
+  "eps_total_meV": 1315.3021770757439,
+  "sampled_max_meV": 82.8657786428879,
+  "ratio": 15.872682289562142,
+  "lattice_offset_meV": 16.74034716683792
+ }
+]

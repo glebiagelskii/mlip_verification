@@ -1,0 +1,11 @@
+# Environment the experiments ran in (Python 3.13); full lock in environment/environment.lock.json
+torch==2.15.0
+torchani==2.16.0
+ase==3.30.0
+numpy
+scipy
+pandas
+matplotlib
+pillow
+# auto_LiRPA 0.8.0 is NOT installed from PyPI (that release pins old PyTorch):
+#   git clone https://github.com/Verified-Intelligence/auto_LiRPA && export PYTHONPATH=$PWD/auto_LiRPA:$PYTHONPATH

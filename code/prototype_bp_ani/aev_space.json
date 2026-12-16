@@ -1,0 +1,88 @@
+{
+ "O": {
+  "element": "O",
+  "samples": 15360,
+  "active_dims": 128,
+  "constant_offset_eV": -0.3371501564979553,
+  "max_diff_on_data_eV": 0.1287221610546112,
+  "rms_diff_on_data_eV": 0.02162681333720684,
+  "axis/CROWN": {
+   "boxes": 1,
+   "eps_cert_eV": 5039.54052734375,
+   "median_box_bound_eV": 5039.54052734375,
+   "max_at_random_points_eV": 0.7124444842338562,
+   "seconds": 0.2
+  },
+  "pca/CROWN": {
+   "boxes": 1,
+   "eps_cert_eV": 4463.99072265625,
+   "median_box_bound_eV": 4463.99072265625,
+   "max_at_random_points_eV": 0.22857028245925903,
+   "seconds": 0.12
+  },
+  "pca16/CROWN": {
+   "boxes": 16,
+   "eps_cert_eV": 2974.92138671875,
+   "median_box_bound_eV": 2304.892333984375,
+   "max_at_random_points_eV": 0.6438109874725342,
+   "seconds": 0.39
+  },
+  "pca128/CROWN": {
+   "boxes": 128,
+   "eps_cert_eV": 1631.2828369140625,
+   "median_box_bound_eV": 1251.74658203125,
+   "max_at_random_points_eV": 0.14346444606781006,
+   "seconds": 1.98
+  },
+  "pca1024/CROWN": {
+   "boxes": 1024,
+   "eps_cert_eV": 884.017333984375,
+   "median_box_bound_eV": 418.06787109375,
+   "max_at_random_points_eV": 0.12090519070625305,
+   "seconds": 13.1
+  }
+ },
+ "H": {
+  "element": "H",
+  "samples": 30720,
+  "active_dims": 128,
+  "constant_offset_eV": 0.1716245710849762,
+  "max_diff_on_data_eV": 0.07963359355926514,
+  "rms_diff_on_data_eV": 0.011541085317730904,
+  "axis/CROWN": {
+   "boxes": 1,
+   "eps_cert_eV": 11566.3369140625,
+   "median_box_bound_eV": 11566.3369140625,
+   "max_at_random_points_eV": 0.7853260040283203,
+   "seconds": 0.16
+  },
+  "pca/CROWN": {
+   "boxes": 1,
+   "eps_cert_eV": 15720.884765625,
+   "median_box_bound_eV": 15720.884765625,
+   "max_at_random_points_eV": 0.5023267269134521,
+   "seconds": 0.14
+  },
+  "pca16/CROWN": {
+   "boxes": 16,
+   "eps_cert_eV": 9899.21875,
+   "median_box_bound_eV": 7339.14794921875,
+   "max_at_random_points_eV": 0.24004878103733063,
+   "seconds": 0.42
+  },
+  "pca128/CROWN": {
+   "boxes": 128,
+   "eps_cert_eV": 6207.83056640625,
+   "median_box_bound_eV": 3479.56005859375,
+   "max_at_random_points_eV": 0.18426653742790222,
+   "seconds": 2.73
+  },
+  "pca1024/CROWN": {
+   "boxes": 1024,
+   "eps_cert_eV": 2897.713623046875,
+   "median_box_bound_eV": 1320.4697265625,
+   "max_at_random_points_eV": 0.08535531163215637,
+   "seconds": 17.51
+  }
+ }
+}

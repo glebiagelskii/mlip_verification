@@ -1,0 +1,122 @@
+[
+ {
+  "scheme": "bf16",
+  "temperature": "300K",
+  "sigma_A": 0.0778138805098422,
+  "n_cells": 1000,
+  "E_per_atom_rmse_meV": 23.261392953007885,
+  "E_per_atom_mean_shift_meV": 23.26134872980438,
+  "site_E_max_abs_meV": 24.76456034146146,
+  "site_E_max_minus_cellmean_meV": 2.2301471778428255,
+  "F_rmse_meV_per_A": 3.993118307931351,
+  "F_max_meV_per_A": 18.6086520908324
+ },
+ {
+  "scheme": "fp16",
+  "temperature": "300K",
+  "sigma_A": 0.0778138805098422,
+  "n_cells": 1000,
+  "E_per_atom_rmse_meV": 1.1117217233236738,
+  "E_per_atom_mean_shift_meV": 1.1116998496983672,
+  "site_E_max_abs_meV": 1.275249357963304,
+  "site_E_max_minus_cellmean_meV": 0.24908914258948978,
+  "F_rmse_meV_per_A": 0.602859343131206,
+  "F_max_meV_per_A": 2.103875089947138
+ },
+ {
+  "scheme": "int8_pc",
+  "temperature": "300K",
+  "sigma_A": 0.0778138805098422,
+  "n_cells": 1000,
+  "E_per_atom_rmse_meV": 6.248313651877656,
+  "E_per_atom_mean_shift_meV": -6.2478303674958005,
+  "site_E_max_abs_meV": 14.74727776984075,
+  "site_E_max_minus_cellmean_meV": 8.490884826319656,
+  "F_rmse_meV_per_A": 6.623383836378476,
+  "F_max_meV_per_A": 33.36561918863179
+ },
+ {
+  "scheme": "int8_pt",
+  "temperature": "300K",
+  "sigma_A": 0.0778138805098422,
+  "n_cells": 1000,
+  "E_per_atom_rmse_meV": 56.512629842996326,
+  "E_per_atom_mean_shift_meV": -56.512339530267695,
+  "site_E_max_abs_meV": 59.87222950000515,
+  "site_E_max_minus_cellmean_meV": 7.466814877018169,
+  "F_rmse_meV_per_A": 15.416982422757789,
+  "F_max_meV_per_A": 57.87655270336689
+ },
+ {
+  "scheme": "int4_pc",
+  "temperature": "300K",
+  "sigma_A": 0.0778138805098422,
+  "n_cells": 1000,
+  "E_per_atom_rmse_meV": 699.7567072469116,
+  "E_per_atom_mean_shift_meV": 699.7563314176632,
+  "site_E_max_abs_meV": 772.285962969935,
+  "site_E_max_minus_cellmean_meV": 127.47238502012814,
+  "F_rmse_meV_per_A": 63.03051475666625,
+  "F_max_meV_per_A": 561.3178980351918
+ },
+ {
+  "scheme": "bf16",
+  "temperature": "600K",
+  "sigma_A": 0.11344602240713422,
+  "n_cells": 1000,
+  "E_per_atom_rmse_meV": 22.838813196919702,
+  "E_per_atom_mean_shift_meV": 22.838630636889043,
+  "site_E_max_abs_meV": 24.720155040427017,
+  "site_E_max_minus_cellmean_meV": 3.1815024689197946,
+  "F_rmse_meV_per_A": 5.412639694914501,
+  "F_max_meV_per_A": 23.036911725247577
+ },
+ {
+  "scheme": "fp16",
+  "temperature": "600K",
+  "sigma_A": 0.11344602240713422,
+  "n_cells": 1000,
+  "E_per_atom_rmse_meV": 1.0583556084452364,
+  "E_per_atom_mean_shift_meV": 1.0583001059242632,
+  "site_E_max_abs_meV": 1.4349258210262228,
+  "site_E_max_minus_cellmean_meV": 0.3803263587899078,
+  "F_rmse_meV_per_A": 0.6667281224434021,
+  "F_max_meV_per_A": 4.983066831222516
+ },
+ {
+  "scheme": "int8_pc",
+  "temperature": "600K",
+  "sigma_A": 0.11344602240713422,
+  "n_cells": 1000,
+  "E_per_atom_rmse_meV": 6.714170551537342,
+  "E_per_atom_mean_shift_meV": -6.712167636820818,
+  "site_E_max_abs_meV": 19.7686233361285,
+  "site_E_max_minus_cellmean_meV": 12.705351246125263,
+  "F_rmse_meV_per_A": 9.710580689678729,
+  "F_max_meV_per_A": 51.18820146997116
+ },
+ {
+  "scheme": "int8_pt",
+  "temperature": "600K",
+  "sigma_A": 0.11344602240713422,
+  "n_cells": 1000,
+  "E_per_atom_rmse_meV": 54.929117055777965,
+  "E_per_atom_mean_shift_meV": -54.92812020124789,
+  "site_E_max_abs_meV": 60.185252348247786,
+  "site_E_max_minus_cellmean_meV": 14.764606950436395,
+  "F_rmse_meV_per_A": 19.10538406726489,
+  "F_max_meV_per_A": 107.68056425173711
+ },
+ {
+  "scheme": "int4_pc",
+  "temperature": "600K",
+  "sigma_A": 0.11344602240713422,
+  "n_cells": 1000,
+  "E_per_atom_rmse_meV": 691.7086196470507,
+  "E_per_atom_mean_shift_meV": 691.704786224299,
+  "site_E_max_abs_meV": 778.4506943231273,
+  "site_E_max_minus_cellmean_meV": 208.21409469575036,
+  "F_rmse_meV_per_A": 132.83342483230385,
+  "F_max_meV_per_A": 994.6741628187388
+ }
+]

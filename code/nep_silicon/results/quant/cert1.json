@@ -1,0 +1,128 @@
+[
+ {
+  "model": "original",
+  "domain": "1-D",
+  "certified_r_star": 1.3533935546875,
+  "highest_violation": [
+   1.3533935546875
+  ],
+  "boxes": 26,
+  "time_s": 47.9
+ },
+ {
+  "model": "original",
+  "domain": "2-D",
+  "certified_r_star": 1.3533935546875,
+  "highest_violation": [
+   1.3533935546875,
+   -0.11875
+  ],
+  "boxes": 586,
+  "time_s": 139.6
+ },
+ {
+  "model": "fp16",
+  "domain": "1-D",
+  "certified_r_star": 1.3533935546875,
+  "highest_violation": [
+   1.3533935546875
+  ],
+  "boxes": 26,
+  "time_s": 4.2
+ },
+ {
+  "model": "fp16",
+  "domain": "2-D",
+  "certified_r_star": 1.3533935546875,
+  "highest_violation": [
+   1.3533935546875,
+   -0.11875
+  ],
+  "boxes": 586,
+  "time_s": 80.8
+ },
+ {
+  "model": "bf16",
+  "domain": "1-D",
+  "certified_r_star": 1.35308837890625,
+  "highest_violation": [
+   1.35308837890625
+  ],
+  "boxes": 28,
+  "time_s": 4.7
+ },
+ {
+  "model": "bf16",
+  "domain": "2-D",
+  "certified_r_star": 1.35400390625,
+  "highest_violation": [
+   1.3533935546875,
+   -0.11875
+  ],
+  "boxes": 592,
+  "time_s": 84.7
+ },
+ {
+  "model": "int8_pc",
+  "domain": "1-D",
+  "certified_r_star": 1.3533935546875,
+  "highest_violation": [
+   1.3533935546875
+  ],
+  "boxes": 26,
+  "time_s": 5.4
+ },
+ {
+  "model": "int8_pc",
+  "domain": "2-D",
+  "certified_r_star": 1.3533935546875,
+  "highest_violation": [
+   1.3533935546875,
+   -0.11875
+  ],
+  "boxes": 586,
+  "time_s": 91.3
+ },
+ {
+  "model": "int8_pt",
+  "domain": "1-D",
+  "certified_r_star": 1.3546142578125,
+  "highest_violation": [
+   1.35400390625
+  ],
+  "boxes": 28,
+  "time_s": 5.0
+ },
+ {
+  "model": "int8_pt",
+  "domain": "2-D",
+  "certified_r_star": 1.3546142578125,
+  "highest_violation": [
+   1.35400390625,
+   -0.11875
+  ],
+  "boxes": 632,
+  "time_s": 90.3
+ },
+ {
+  "model": "int4_pc",
+  "domain": "1-D",
+  "certified_r_star": 1.33355712890625,
+  "highest_violation": [
+   1.33355712890625
+  ],
+  "boxes": 28,
+  "time_s": 4.7
+ },
+ {
+  "model": "int4_pc",
+  "domain": "2-D",
+  "certified_r_star": 1.33447265625,
+  "highest_violation": [
+   1.3338623046875,
+   -0.11875
+  ],
+  "boxes": 552,
+  "time_s": 76.1
+ }
+]

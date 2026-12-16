@@ -1,0 +1,51 @@
+/usr/local/lib/python3.13/site-packages/torch/jit/_script.py:1488: DeprecationWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/home/claude/crown_mlip/ani_water.py:116: TracerWarning: Converting a tensor to a Python integer might cause the trace to be incorrect. We can't record the data flow of Python values, so this value will be treated as a constant in the future. This means that the trace might not generalize to other inputs!
+  A = lambda a, b: self.radlen + int(self.triu[a, b]) * 32
+/home/claude/ext/auto_LiRPA/auto_LiRPA/operators/base.py:493: UserWarning: Constant operand of node [96mBoundAdd(name=/2415, inputs=[/2403, /2414], perturbed=True)[0m has batch dimension. Please check your model implementation. Constant operands [93mSHOULD NOT[0m have batch dimension.
+  warnings.warn(f"Constant operand of node \033[96m{self}\033[0m has batch dimension. "
+/home/claude/ext/auto_LiRPA/auto_LiRPA/operators/base.py:493: UserWarning: Constant operand of node [96mBoundAdd(name=/2488, inputs=[/2476, /2487], perturbed=True)[0m has batch dimension. Please check your model implementation. Constant operands [93mSHOULD NOT[0m have batch dimension.
+  warnings.warn(f"Constant operand of node \033[96m{self}\033[0m has batch dimension. "
+/home/claude/ext/auto_LiRPA/auto_LiRPA/operators/base.py:493: UserWarning: Constant operand of node [96mBoundAdd(name=/2185, inputs=[/2173, /2184], perturbed=True)[0m has batch dimension. Please check your model implementation. Constant operands [93mSHOULD NOT[0m have batch dimension.
+  warnings.warn(f"Constant operand of node \033[96m{self}\033[0m has batch dimension. "
+/home/claude/ext/auto_LiRPA/auto_LiRPA/operators/base.py:493: UserWarning: Constant operand of node [96mBoundAdd(name=/2258, inputs=[/2246, /2257], perturbed=True)[0m has batch dimension. Please check your model implementation. Constant operands [93mSHOULD NOT[0m have batch dimension.
+  warnings.warn(f"Constant operand of node \033[96m{self}\033[0m has batch dimension. "
+/home/claude/ext/auto_LiRPA/auto_LiRPA/operators/base.py:493: UserWarning: Constant operand of node [96mBoundAdd(name=/1955, inputs=[/1943, /1954], perturbed=True)[0m has batch dimension. Please check your model implementation. Constant operands [93mSHOULD NOT[0m have batch dimension.
+  warnings.warn(f"Constant operand of node \033[96m{self}\033[0m has batch dimension. "
+/home/claude/ext/auto_LiRPA/auto_LiRPA/operators/base.py:493: UserWarning: Constant operand of node [96mBoundAdd(name=/2028, inputs=[/2016, /2027], perturbed=True)[0m has batch dimension. Please check your model implementation. Constant operands [93mSHOULD NOT[0m have batch dimension.
+  warnings.warn(f"Constant operand of node \033[96m{self}\033[0m has batch dimension. "
+/home/claude/ext/auto_LiRPA/auto_LiRPA/operators/base.py:493: UserWarning: Constant operand of node [96mBoundAdd(name=/1725, inputs=[/1713, /1724], perturbed=True)[0m has batch dimension. Please check your model implementation. Constant operands [93mSHOULD NOT[0m have batch dimension.
+  warnings.warn(f"Constant operand of node \033[96m{self}\033[0m has batch dimension. "
+/home/claude/ext/auto_LiRPA/auto_LiRPA/operators/base.py:493: UserWarning: Constant operand of node [96mBoundAdd(name=/1798, inputs=[/1786, /1797], perturbed=True)[0m has batch dimension. Please check your model implementation. Constant operands [93mSHOULD NOT[0m have batch dimension.
+  warnings.warn(f"Constant operand of node \033[96m{self}\033[0m has batch dimension. "
+/home/claude/ext/auto_LiRPA/auto_LiRPA/operators/base.py:493: UserWarning: Constant operand of node [96mBoundAdd(name=/1495, inputs=[/1483, /1494], perturbed=True)[0m has batch dimension. Please check your model implementation. Constant operands [93mSHOULD NOT[0m have batch dimension.
+  warnings.warn(f"Constant operand of node \033[96m{self}\033[0m has batch dimension. "
+/home/claude/ext/auto_LiRPA/auto_LiRPA/operators/base.py:493: UserWarning: Constant operand of node [96mBoundAdd(name=/1568, inputs=[/1556, /1567], perturbed=True)[0m has batch dimension. Please check your model implementation. Constant operands [93mSHOULD NOT[0m have batch dimension.
+  warnings.warn(f"Constant operand of node \033[96m{self}\033[0m has batch dimension. "
+/home/claude/ext/auto_LiRPA/auto_LiRPA/operators/base.py:493: UserWarning: Constant operand of node [96mBoundAdd(name=/1265, inputs=[/1253, /1264], perturbed=True)[0m has batch dimension. Please check your model implementation. Constant operands [93mSHOULD NOT[0m have batch dimension.
+  warnings.warn(f"Constant operand of node \033[96m{self}\033[0m has batch dimension. "
+/home/claude/ext/auto_LiRPA/auto_LiRPA/operators/base.py:493: UserWarning: Constant operand of node [96mBoundAdd(name=/1338, inputs=[/1326, /1337], perturbed=True)[0m has batch dimension. Please check your model implementation. Constant operands [93mSHOULD NOT[0m have batch dimension.
+  warnings.warn(f"Constant operand of node \033[96m{self}\033[0m has batch dimension. "
+/home/claude/ext/auto_LiRPA/auto_LiRPA/operators/base.py:493: UserWarning: Constant operand of node [96mBoundAdd(name=/1035, inputs=[/1023, /1034], perturbed=True)[0m has batch dimension. Please check your model implementation. Constant operands [93mSHOULD NOT[0m have batch dimension.
+  warnings.warn(f"Constant operand of node \033[96m{self}\033[0m has batch dimension. "
+/home/claude/ext/auto_LiRPA/auto_LiRPA/operators/base.py:493: UserWarning: Constant operand of node [96mBoundAdd(name=/1108, inputs=[/1096, /1107], perturbed=True)[0m has batch dimension. Please check your model implementation. Constant operands [93mSHOULD NOT[0m have batch dimension.
+  warnings.warn(f"Constant operand of node \033[96m{self}\033[0m has batch dimension. "
+/home/claude/ext/auto_LiRPA/auto_LiRPA/operators/base.py:493: UserWarning: Constant operand of node [96mBoundAdd(name=/773, inputs=[/757, /772], perturbed=True)[0m has batch dimension. Please check your model implementation. Constant operands [93mSHOULD NOT[0m have batch dimension.
+  warnings.warn(f"Constant operand of node \033[96m{self}\033[0m has batch dimension. "
+/home/claude/ext/auto_LiRPA/auto_LiRPA/operators/base.py:493: UserWarning: Constant operand of node [96mBoundAdd(name=/859, inputs=[/841, /858], perturbed=True)[0m has batch dimension. Please check your model implementation. Constant operands [93mSHOULD NOT[0m have batch dimension.
+  warnings.warn(f"Constant operand of node \033[96m{self}\033[0m has batch dimension. "
+/home/claude/ext/auto_LiRPA/auto_LiRPA/operators/base.py:493: UserWarning: Constant operand of node [96mBoundSub(name=/286, inputs=[/158, /1], perturbed=True)[0m has batch dimension. Please check your model implementation. Constant operands [93mSHOULD NOT[0m have batch dimension.
+  warnings.warn(f"Constant operand of node \033[96m{self}\033[0m has batch dimension. "
+/home/claude/ext/auto_LiRPA/auto_LiRPA/operators/base.py:493: UserWarning: Constant operand of node [96mBoundSub(name=/691, inputs=[/688, /2], perturbed=True)[0m has batch dimension. Please check your model implementation. Constant operands [93mSHOULD NOT[0m have batch dimension.
+  warnings.warn(f"Constant operand of node \033[96m{self}\033[0m has batch dimension. "
+/home/claude/ext/auto_LiRPA/auto_LiRPA/operators/base.py:493: UserWarning: Constant operand of node [96mBoundSub(name=/206, inputs=[/rin, /1], perturbed=True)[0m has batch dimension. Please check your model implementation. Constant operands [93mSHOULD NOT[0m have batch dimension.
+  warnings.warn(f"Constant operand of node \033[96m{self}\033[0m has batch dimension. "
+/home/claude/ext/auto_LiRPA/auto_LiRPA/operators/base.py:493: UserWarning: Constant operand of node [96mBoundSub(name=/549, inputs=[/546, /2], perturbed=True)[0m has batch dimension. Please check your model implementation. Constant operands [93mSHOULD NOT[0m have batch dimension.
+  warnings.warn(f"Constant operand of node \033[96m{self}\033[0m has batch dimension. "
+/home/claude/ext/auto_LiRPA/auto_LiRPA/operators/base.py:493: UserWarning: Constant operand of node [96mBoundSub(name=/396, inputs=[/393, /2], perturbed=True)[0m has batch dimension. Please check your model implementation. Constant operands [93mSHOULD NOT[0m have batch dimension.
+  warnings.warn(f"Constant operand of node \033[96m{self}\033[0m has batch dimension. "
+CROWN-IBP {'certified_radius': 0.5052, 'boxes': 6010, 'seconds': 99.2}
+{'r_eq': 0.9634999632835388, 'r_rep': 0.863, 'dense_turnover': 0.5046000480651855, 'CROWN-IBP': {'certified_radius': 0.5052, 'boxes': 6010, 'seconds': 99.2}, 'E_wall_max_rel_eq_eV': 8.508, 'E(0.2)-E_eq': 4.333, 'E(0.3)-E_eq': 5.752, 'E(0.4)-E_eq': 7.489, 'E(0.5)-E_eq': 8.506, 'E(0.6)-E_eq': 7.131, 'E(0.7)-E_eq': 3.528, 'E(0.8)-E_eq': 1.061}
+/home/claude/crown_mlip/water_radius.py:21: ResourceWarning: unclosed file <_io.TextIOWrapper name='water_radius.json' mode='w' encoding='utf-8'>
+  print(res); json.dump(res, open("water_radius.json", "w"), indent=1)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback

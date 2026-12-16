@@ -1,0 +1,162 @@
+[
+ {
+  "lam": 0.0,
+  "train_s": 91,
+  "rmse_teacher_ref_meV": 6.871526129543781,
+  "rmse_student_teacher_meV": 2.211051294580102,
+  "rmse_student_ref_meV": 7.6064253225922585,
+  "pathnorm_teacher": 3740.8466796875,
+  "pathnorm_student": 1183.1539306640625,
+  "cert": {
+   "student vs teacher": {
+    "true_max_lb_meV": 1.2660026550292969,
+    "energy_one_box_meV": 267.6231861114502,
+    "force_path_meV": 46.409175395965576,
+    "ratio_force": 36.6580395480226,
+    "seconds": 20.1
+   },
+   "teacher vs ref": {
+    "true_max_lb_meV": 3.7703514099121094,
+    "energy_one_box_meV": 212.7976417541504,
+    "force_path_meV": 33.54135975241661,
+    "ratio_force": 8.896083177880358,
+    "seconds": 22.8
+   },
+   "student vs ref": {
+    "true_max_lb_meV": 3.2935142517089844,
+    "energy_one_box_meV": 198.90069961547852,
+    "force_path_meV": 29.829729795455933,
+    "ratio_force": 9.057112711741711,
+    "seconds": 22.0
+   }
+  }
+ },
+ {
+  "lam": 1e-08,
+  "train_s": 91,
+  "rmse_teacher_ref_meV": 6.81521138176322,
+  "rmse_student_teacher_meV": 2.376848366111517,
+  "rmse_student_ref_meV": 7.68915843218565,
+  "pathnorm_teacher": 1188.663818359375,
+  "pathnorm_student": 607.5827026367188,
+  "cert": {
+   "student vs teacher": {
+    "true_max_lb_meV": 2.2912025451660156,
+    "energy_one_box_meV": 259.857177734375,
+    "force_path_meV": 48.1555062532425,
+    "ratio_force": 21.01756841831426,
+    "seconds": 17.4
+   },
+   "teacher vs ref": {
+    "true_max_lb_meV": 1.6264915466308594,
+    "energy_one_box_meV": 199.12958145141602,
+    "force_path_meV": 30.593640953302383,
+    "ratio_force": 18.80959112063911,
+    "seconds": 21.0
+   },
+   "student vs ref": {
+    "true_max_lb_meV": 3.3502578735351562,
+    "energy_one_box_meV": 196.34437561035156,
+    "force_path_meV": 30.4609677195549,
+    "ratio_force": 9.092126298747509,
+    "seconds": 17.3
+   }
+  }
+ },
+ {
+  "lam": 1e-07,
+  "train_s": 93,
+  "rmse_teacher_ref_meV": 7.122707087546587,
+  "rmse_student_teacher_meV": 2.3102646227926016,
+  "rmse_student_ref_meV": 7.988207042217255,
+  "pathnorm_teacher": 369.15386962890625,
+  "pathnorm_student": 281.222900390625,
+  "cert": {
+   "student vs teacher": {
+    "true_max_lb_meV": 1.689910888671875,
+    "energy_one_box_meV": 267.08984375,
+    "force_path_meV": 45.43389439582825,
+    "ratio_force": 26.88537880925508,
+    "seconds": 18.7
+   },
+   "teacher vs ref": {
+    "true_max_lb_meV": 2.1085739135742188,
+    "energy_one_box_meV": 200.70886611938477,
+    "force_path_meV": 28.40382188558579,
+    "ratio_force": 13.470631360244235,
+    "seconds": 20.1
+   },
+   "student vs ref": {
+    "true_max_lb_meV": 3.124713897705078,
+    "energy_one_box_meV": 202.41165161132812,
+    "force_path_meV": 31.114940494298935,
+    "ratio_force": 9.957692612162369,
+    "seconds": 18.1
+   }
+  }
+ },
+ {
+  "lam": 1e-06,
+  "train_s": 97,
+  "rmse_teacher_ref_meV": 8.304950781166553,
+  "rmse_student_teacher_meV": 3.069834318011999,
+  "rmse_student_ref_meV": 9.916120208799839,
+  "pathnorm_teacher": 149.83140563964844,
+  "pathnorm_student": 125.80721282958984,
+  "cert": {
+   "student vs teacher": {
+    "true_max_lb_meV": 0.37288665771484375,
+    "energy_one_box_meV": 275.87890625,
+    "force_path_meV": 39.8103141784668,
+    "ratio_force": 106.7625063938619,
+    "seconds": 20.8
+   },
+   "teacher vs ref": {
+    "true_max_lb_meV": 2.6993751525878906,
+    "energy_one_box_meV": 218.37472915649414,
+    "force_path_meV": 26.82504415512085,
+    "ratio_force": 9.937501324854265,
+    "seconds": 20.3
+   },
+   "student vs ref": {
+    "true_max_lb_meV": 2.4738311767578125,
+    "energy_one_box_meV": 211.1682891845703,
+    "force_path_meV": 26.223074048757553,
+    "ratio_force": 10.600187391576716,
+    "seconds": 17.0
+   }
+  }
+ },
+ {
+  "lam": 1e-05,
+  "train_s": 95,
+  "rmse_teacher_ref_meV": 24.01045151054859,
+  "rmse_student_teacher_meV": 6.929050665348768,
+  "rmse_student_ref_meV": 29.84263375401497,
+  "pathnorm_teacher": 30.78636932373047,
+  "pathnorm_student": 10.233149528503418,
+  "cert": {
+   "student vs teacher": {
+    "true_max_lb_meV": 2.3555755615234375,
+    "energy_one_box_meV": 160.6656312942505,
+    "force_path_meV": 23.35846900939941,
+    "ratio_force": 9.916246963562752,
+    "seconds": 19.1
+   },
+   "teacher vs ref": {
+    "true_max_lb_meV": 4.641056060791016,
+    "energy_one_box_meV": 132.33494758605957,
+    "force_path_meV": 21.458325386047363,
+    "ratio_force": 4.623586766670091,
+    "seconds": 20.1
+   },
+   "student vs ref": {
+    "true_max_lb_meV": 6.718158721923828,
+    "energy_one_box_meV": 113.2972240447998,
+    "force_path_meV": 22.843409031629562,
+    "ratio_force": 3.4002484872950527,
+    "seconds": 18.5
+   }
+  }
+ }
+]

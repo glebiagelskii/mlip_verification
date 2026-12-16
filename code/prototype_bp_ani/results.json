@@ -1,0 +1,246 @@
+{
+ "scans_P1": {
+  "A (wall sampled)": {
+   "0.05": {
+    "min_E": 2.256882667541504,
+    "violation_found": false
+   },
+   "0.02": {
+    "min_E": 2.256882667541504,
+    "violation_found": false
+   },
+   "0.01": {
+    "min_E": 2.256882667541504,
+    "violation_found": false
+   },
+   "0.001": {
+    "min_E": 2.2568817138671875,
+    "violation_found": false
+   }
+  },
+  "B (wall unsampled)": {
+   "0.05": {
+    "min_E": 1.8986806869506836,
+    "violation_found": false
+   },
+   "0.02": {
+    "min_E": 1.8986806869506836,
+    "violation_found": false
+   },
+   "0.01": {
+    "min_E": 1.8986806869506836,
+    "violation_found": false
+   },
+   "0.001": {
+    "min_E": 1.8986804485321045,
+    "violation_found": false
+   }
+  },
+  "A + planted fault": {
+   "0.05": {
+    "min_E": 2.256882667541504,
+    "violation_found": false
+   },
+   "0.02": {
+    "min_E": 2.256882667541504,
+    "violation_found": false
+   },
+   "0.01": {
+    "min_E": -0.28931427001953125,
+    "violation_found": true
+   },
+   "0.001": {
+    "min_E": -2.7099456787109375,
+    "violation_found": true
+   }
+  }
+ },
+ "P1_energy_floor": {
+  "A (wall sampled)": {
+   "IBP": {
+    "status": "CERTIFIED",
+    "boxes": 7,
+    "time": 0.01739025115966797,
+    "certified_frac": 1.0,
+    "counterexample": null,
+    "undecided": 0
+   },
+   "CROWN": {
+    "status": "CERTIFIED",
+    "boxes": 5,
+    "time": 0.2985804080963135,
+    "certified_frac": 1.0,
+    "counterexample": null,
+    "undecided": 0
+   }
+  },
+  "B (wall unsampled)": {
+   "IBP": {
+    "status": "CERTIFIED",
+    "boxes": 5,
+    "time": 0.01235508918762207,
+    "certified_frac": 1.0,
+    "counterexample": null,
+    "undecided": 0
+   },
+   "CROWN": {
+    "status": "CERTIFIED",
+    "boxes": 3,
+    "time": 0.2572453022003174,
+    "certified_frac": 1.0,
+    "counterexample": null,
+    "undecided": 0
+   }
+  },
+  "A + planted fault": {
+   "IBP": {
+    "status": "FALSIFIED",
+    "boxes": 9,
+    "time": 0.030468225479125977,
+    "certified_frac": 0.9375000558793578,
+    "counterexample": [
+     [
+      1.225000023841858
+     ],
+     -1.7555160522460938
+    ],
+    "undecided": 0
+   },
+   "CROWN": {
+    "status": "FALSIFIED",
+    "boxes": 9,
+    "time": 0.41907262802124023,
+    "certified_frac": 0.9375000558793578,
+    "counterexample": [
+     [
+      1.225000023841858
+     ],
+     -1.7555160522460938
+    ],
+    "undecided": 0
+   }
+  }
+ },
+ "P2_monotone_repulsion": {
+  "A (wall sampled)": {
+   "IBP": {
+    "status": "CERTIFIED",
+    "boxes": 35,
+    "time": 0.05618929862976074,
+    "certified_frac": 1.0,
+    "counterexample": null,
+    "undecided": 0
+   },
+   "CROWN": {
+    "status": "CERTIFIED",
+    "boxes": 9,
+    "time": 0.5022411346435547,
+    "certified_frac": 1.0,
+    "counterexample": null,
+    "undecided": 0
+   }
+  },
+  "B (wall unsampled)": {
+   "IBP": {
+    "status": "CERTIFIED",
+    "boxes": 31,
+    "time": 0.03201460838317871,
+    "certified_frac": 1.0,
+    "counterexample": null,
+    "undecided": 0
+   },
+   "CROWN": {
+    "status": "CERTIFIED",
+    "boxes": 9,
+    "time": 0.5568883419036865,
+    "certified_frac": 1.0,
+    "counterexample": null,
+    "undecided": 0
+   }
+  },
+  "A + planted fault": {
+   "IBP": {
+    "status": "FALSIFIED",
+    "boxes": 31,
+    "time": 0.04910874366760254,
+    "certified_frac": 0.8749999770751358,
+    "counterexample": [
+     [
+      1.2296874523162842
+     ],
+     1270.9276123046875
+    ],
+    "undecided": 0
+   },
+   "CROWN": {
+    "status": "FALSIFIED",
+    "boxes": 15,
+    "time": 0.7470889091491699,
+    "certified_frac": 0.9687500171936482,
+    "counterexample": [
+     [
+      1.2296874523162842
+     ],
+     1270.9276123046875
+    ],
+    "undecided": 0
+   }
+  }
+ },
+ "P3_trimer": {
+  "box": [
+   [
+    0.6,
+    1.2,
+    1.2
+   ],
+   [
+    1.4,
+    4.0,
+    4.0
+   ]
+  ],
+  "threshold": -2.7388927936553955,
+  "reference_min_on_grid": -1.7388927936553955,
+  "A (wall sampled)": {
+   "grid81^3_min": -1.7625808715820312,
+   "CROWN": {
+    "status": "CERTIFIED",
+    "boxes": 433,
+    "time": 2.471597194671631,
+    "certified_frac": 0.9999999881208843,
+    "counterexample": null,
+    "undecided": 0
+   }
+  },
+  "B (wall unsampled)": {
+   "grid81^3_min": -2.034262180328369,
+   "CROWN": {
+    "status": "CERTIFIED",
+    "boxes": 207,
+    "time": 1.9808127880096436,
+    "certified_frac": 0.9999999714901223,
+    "counterexample": null,
+    "undecided": 0
+   }
+  },
+  "A + planted fault": {
+   "grid81^3_min": -4.274084091186523,
+   "CROWN": {
+    "status": "FALSIFIED",
+    "boxes": 3273,
+    "time": 5.296964168548584,
+    "certified_frac": 0.8759156473599407,
+    "counterexample": [
+     [
+      1.225000023841858,
+      1.5062499046325684,
+      1.7687499523162842
+     ],
+     -3.092905044555664
+    ],
+    "undecided": 0
+   }
+  }
+ }
+}

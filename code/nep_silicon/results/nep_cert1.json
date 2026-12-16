@@ -1,0 +1,75 @@
+[
+ {
+  "model": "original",
+  "domain": "1-D",
+  "certified_r_star": 1.3528564453125,
+  "highest_violation": [
+   1.3528564453125
+  ],
+  "boxes": 29,
+  "time_s": 4.4
+ },
+ {
+  "model": "original",
+  "domain": "2-D",
+  "certified_r_star": 1.3541748046875,
+  "highest_violation": [
+   1.35384521484375,
+   -0.19375
+  ],
+  "boxes": 496,
+  "time_s": 38.7
+ },
+ {
+  "model": "light patch (0.19%)",
+  "domain": "1-D",
+  "certified_r_star": 1.3238525390625,
+  "highest_violation": [
+   1.3238525390625
+  ],
+  "boxes": 26,
+  "time_s": 4.3
+ },
+ {
+  "model": "light patch (0.19%)",
+  "domain": "2-D",
+  "certified_r_star": 1.3251708984375,
+  "highest_violation": [
+   1.32451171875,
+   -0.19375
+  ],
+  "boxes": 432,
+  "time_s": 31.9
+ },
+ {
+  "model": "main patch (1.04%)",
+  "domain": "1-D",
+  "certified_r_star": 1.2065185546875,
+  "highest_violation": [
+   1.205859375
+  ],
+  "boxes": 31,
+  "time_s": 3.9
+ },
+ {
+  "model": "main patch (1.04%)",
+  "domain": "2-D",
+  "certified_r_star": 1.2065185546875,
+  "highest_violation": [
+   1.2061889648437498,
+   -0.19375
+  ],
+  "boxes": 555,
+  "time_s": 33.8
+ },
+ {
+  "model": "certifiability-aware patch",
+  "domain": "1-D",
+  "certified_r_star": 1.3528564453125,
+  "highest_violation": [
+   1.3528564453125
+  ],
+  "boxes": 27,
+  "time_s": 3.9
+ }
+]

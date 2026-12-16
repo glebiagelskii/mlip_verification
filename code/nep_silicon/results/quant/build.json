@@ -1,0 +1,47 @@
+[
+ {
+  "scheme": "bf16",
+  "torch_vs_nepcpu_max_eV": 5.329070518200751e-15,
+  "file_vs_memory_weight_max": 5.000000413701855e-12,
+  "dE_site_val_max_meV": 24.136826463323047,
+  "W0_rel_change_pct": 0.16239006701495098,
+  "w1_rel_change_pct": 0.15861755327555538,
+  "W0_max_abs_change": 0.00745629999999986
+ },
+ {
+  "scheme": "fp16",
+  "torch_vs_nepcpu_max_eV": 5.329070518200751e-15,
+  "file_vs_memory_weight_max": 5.000000413701855e-10,
+  "dE_site_val_max_meV": 1.2171434880885457,
+  "W0_rel_change_pct": 0.020333168091465834,
+  "w1_rel_change_pct": 0.021810985326679917,
+  "W0_max_abs_change": 0.0008968999999998672
+ },
+ {
+  "scheme": "int8_pc",
+  "torch_vs_nepcpu_max_eV": 4.440892098500626e-15,
+  "file_vs_memory_weight_max": 4.5669290571481724e-10,
+  "dE_site_val_max_meV": 12.737631112166525,
+  "W0_rel_change_pct": 0.7530567699536121,
+  "w1_rel_change_pct": 0.7001794827650615,
+  "W0_max_abs_change": 0.019512996000000005
+ },
+ {
+  "scheme": "int8_pt",
+  "torch_vs_nepcpu_max_eV": 5.329070518200751e-15,
+  "file_vs_memory_weight_max": 4.5669290571481724e-10,
+  "dE_site_val_max_meV": 59.147526706829545,
+  "W0_rel_change_pct": 1.5227624152014814,
+  "w1_rel_change_pct": 0.7001794827650615,
+  "W0_max_abs_change": 0.020247079199999962
+ },
+ {
+  "scheme": "int4_pc",
+  "torch_vs_nepcpu_max_eV": 4.440892098500626e-15,
+  "file_vs_memory_weight_max": 2.857145631196545e-10,
+  "dE_site_val_max_meV": 749.9427896020636,
+  "W0_rel_change_pct": 12.619333240513114,
+  "w1_rel_change_pct": 12.100896630266785,
+  "W0_max_abs_change": 0.3460283014
+ }
+]

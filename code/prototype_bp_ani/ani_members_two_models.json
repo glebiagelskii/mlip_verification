@@ -1,0 +1,134 @@
+[
+ {
+  "test": "ANI-2x member 0 vs 1",
+  "interval": "vibrational [0.85, 1.10]",
+  "lo_A": 0.85,
+  "hi_A": 1.1,
+  "eps_cert_meV": 3.2992959022521973,
+  "max_dense_meV": 0.5247145891189575,
+  "ratio": 6.2877914406611195,
+  "boxes": 26061,
+  "seconds": 89.5
+ },
+ {
+  "test": "ANI-2x member 0 vs 1",
+  "interval": "wide [0.80, 1.20]",
+  "lo_A": 0.8,
+  "hi_A": 1.2,
+  "eps_cert_meV": 9.744644165039062,
+  "max_dense_meV": 3.303810954093933,
+  "ratio": 2.9495162708883025,
+  "boxes": 26120,
+  "seconds": 80.5
+ },
+ {
+  "test": "ANI-2x member 0 vs 1",
+  "interval": "short range [0.50, 0.80]",
+  "lo_A": 0.5,
+  "hi_A": 0.8,
+  "eps_cert_meV": 1396.91162109375,
+  "max_dense_meV": 1330.564260482788,
+  "ratio": 1.0498640784075233,
+  "boxes": 11975,
+  "seconds": 40.8
+ },
+ {
+  "test": "ANI-2x member 2 vs 3",
+  "interval": "vibrational [0.85, 1.10]",
+  "lo_A": 0.85,
+  "hi_A": 1.1,
+  "eps_cert_meV": 5.2013397216796875,
+  "max_dense_meV": 1.4585554599761963,
+  "ratio": 3.566089781573732,
+  "boxes": 26061,
+  "seconds": 82.0
+ },
+ {
+  "test": "ANI-2x member 2 vs 3",
+  "interval": "wide [0.80, 1.20]",
+  "lo_A": 0.8,
+  "hi_A": 1.2,
+  "eps_cert_meV": 7.793903350830078,
+  "max_dense_meV": 5.637645721435547,
+  "ratio": 1.3824748371817643,
+  "boxes": 32700,
+  "seconds": 103.1
+ },
+ {
+  "test": "ANI-2x member 2 vs 3",
+  "interval": "short range [0.50, 0.80]",
+  "lo_A": 0.5,
+  "hi_A": 0.8,
+  "eps_cert_meV": 532.1550369262695,
+  "max_dense_meV": 506.8858861923218,
+  "ratio": 1.0498517544525992,
+  "boxes": 11727,
+  "seconds": 34.4
+ },
+ {
+  "test": "ANI-2x member 4 vs 5",
+  "interval": "vibrational [0.85, 1.10]",
+  "lo_A": 0.85,
+  "hi_A": 1.1,
+  "eps_cert_meV": 4.679441452026367,
+  "max_dense_meV": 0.8467994630336761,
+  "ratio": 5.526032616107448,
+  "boxes": 26061,
+  "seconds": 79.5
+ },
+ {
+  "test": "ANI-2x member 4 vs 5",
+  "interval": "wide [0.80, 1.20]",
+  "lo_A": 0.8,
+  "hi_A": 1.2,
+  "eps_cert_meV": 13.370513916015625,
+  "max_dense_meV": 10.329481214284897,
+  "ratio": 1.2944032365851257,
+  "boxes": 21844,
+  "seconds": 70.3
+ },
+ {
+  "test": "ANI-2x member 4 vs 5",
+  "interval": "short range [0.50, 0.80]",
+  "lo_A": 0.5,
+  "hi_A": 0.8,
+  "eps_cert_meV": 2294.0826416015625,
+  "max_dense_meV": 2185.102939605713,
+  "ratio": 1.0498739441609621,
+  "boxes": 4847,
+  "seconds": 14.7
+ },
+ {
+  "test": "ANI-2x member 6 vs 7",
+  "interval": "vibrational [0.85, 1.10]",
+  "lo_A": 0.85,
+  "hi_A": 1.1,
+  "eps_cert_meV": 2.9787421226501465,
+  "max_dense_meV": 0.5985051393508911,
+  "ratio": 4.976969998755135,
+  "boxes": 26061,
+  "seconds": 75.2
+ },
+ {
+  "test": "ANI-2x member 6 vs 7",
+  "interval": "wide [0.80, 1.20]",
+  "lo_A": 0.8,
+  "hi_A": 1.2,
+  "eps_cert_meV": 7.302761077880859,
+  "max_dense_meV": 3.80118191242218,
+  "ratio": 1.921181686678976,
+  "boxes": 40658,
+  "seconds": 116.9
+ },
+ {
+  "test": "ANI-2x member 6 vs 7",
+  "interval": "short range [0.50, 0.80]",
+  "lo_A": 0.5,
+  "hi_A": 0.8,
+  "eps_cert_meV": 2665.365219116211,
+  "max_dense_meV": 2540.001392364502,
+  "ratio": 1.049355810248201,
+  "boxes": 4287,
+  "seconds": 12.7
+ }
+]

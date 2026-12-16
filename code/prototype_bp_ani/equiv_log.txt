@@ -1,0 +1,6 @@
+/usr/local/lib/python3.13/site-packages/torch/jit/_script.py:1488: DeprecationWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+near-eq  [0.90, 1.03] {"eps_cert": 0.007456, "eps_seen": 0.0006, "boxes": 13286, "seconds": 391.7, "loosest_box": [0.90037109375, 0.900390625], "eps_dense": 0.0006}
+vib      [0.85, 1.10] {"eps_cert": 0.008711, "eps_seen": 0.001957, "boxes": 26061, "seconds": 738.9, "loosest_box": [0.8502106311274509, 0.8502297794117647], "eps_dense": 0.001958}
+wide     [0.80, 1.20] {"eps_cert": 0.014864, "eps_seen": 0.007127, "boxes": 40880, "seconds": 1194.1, "loosest_box": [0.80001953125, 0.8000390625], "eps_dense": 0.007127}
+short    [0.50, 0.80] {"eps_cert": 16.042131, "eps_seen": 15.288629, "boxes": 1541, "seconds": 49.2, "loosest_box": [0.502766393442623, 0.502920081967213], "eps_dense": 15.296358}

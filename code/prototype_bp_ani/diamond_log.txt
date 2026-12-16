@@ -1,0 +1,4 @@
+/usr/local/lib/python3.13/site-packages/torch/jit/_script.py:1488: DeprecationWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+ANI-2x {"s_eq": 1.1033999919891357, "a_eq_A": 3.9358, "s_hi": 1.0834, "dense_turnover": 0.8551999926567078, "E(s=0.5)-E_eq_eV/atom": 2203.411, "E(s=0.6)-E_eq_eV/atom": 723.787, "E(s=0.7)-E_eq_eV/atom": 197.152, "E(s=0.8)-E_eq_eV/atom": 52.659, "E(s=0.9)-E_eq_eV/atom": 43.322, "certified_lower_s": 0.98122, "boxes": 3200, "seconds": 41.4, "whole_interval_certified": false}
+ANI-2xr {"s_eq": 1.0836999416351318, "a_eq_A": 3.8656, "s_hi": 1.0637, "dense_turnover": 0.9470999836921692, "E(s=0.5)-E_eq_eV/atom": 133.907, "E(s=0.6)-E_eq_eV/atom": 49.23, "E(s=0.7)-E_eq_eV/atom": 31.591, "E(s=0.8)-E_eq_eV/atom": 6.579, "E(s=0.9)-E_eq_eV/atom": 2.797, "certified_lower_s": 1.0637, "boxes": 288, "seconds": 7.1, "whole_interval_certified": false}

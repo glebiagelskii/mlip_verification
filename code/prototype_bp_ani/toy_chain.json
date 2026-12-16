@@ -1,0 +1,72 @@
+{
+ "teacher_rmse_vs_ref_eV": 0.017275473102927208,
+ "student_rmse_vs_teacher_eV": 0.00798225961625576,
+ "params_teacher": 3010,
+ "params_student": 370,
+ "train_seconds": 147.6,
+ "teacher_vs_ref/CROWN": {
+  "eps_cert": 0.05742502212524414,
+  "eps_seen": 0.05381888151168823,
+  "boxes": 4173,
+  "seconds": 9.5,
+  "loosest_box": [
+   [
+    1.0668749809265137,
+    1.0668749809265137,
+    1.6493360996246338
+   ],
+   [
+    1.0700000524520874,
+    1.0700000524520874,
+    1.6547902822494507
+   ]
+  ],
+  "eps_dense_61cubed": 0.05664032697677612,
+  "free_energy_difference_eV": -0.0048120747541365305,
+  "free_energy_bound_holds": true
+ },
+ "student_vs_teacher/CROWN": {
+  "eps_cert": 0.028482913970947266,
+  "eps_seen": 0.025897972285747528,
+  "boxes": 9601,
+  "seconds": 23.3,
+  "loosest_box": [
+   [
+    0.8762500286102295,
+    0.8700000047683716,
+    1.9929478168487549
+   ],
+   [
+    0.8824999928474426,
+    0.8731250166893005,
+    1.9984019994735718
+   ]
+  ],
+  "eps_dense_61cubed": 0.026916317641735077,
+  "free_energy_difference_eV": -0.0026194466000556416,
+  "free_energy_bound_holds": true
+ },
+ "student_vs_ref/CROWN": {
+  "eps_cert": 0.07522106170654297,
+  "eps_seen": 0.06891521066427231,
+  "boxes": 1881,
+  "seconds": 5.6,
+  "loosest_box": [
+   [
+    1.0637500286102295,
+    1.0637500286102295,
+    1.6493360996246338
+   ],
+   [
+    1.0700000524520874,
+    1.0700000524520874,
+    1.6547902822494507
+   ]
+  ],
+  "eps_dense_61cubed": 0.07373472303152084,
+  "free_energy_difference_eV": -0.007431521354192172,
+  "free_energy_bound_holds": true
+ },
+ "chain_bound_eps_TR_plus_eps_ST": 0.0859079360961914,
+ "direct_eps_SR": 0.07522106170654297
+}

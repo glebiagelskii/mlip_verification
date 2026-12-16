@@ -1,0 +1,33 @@
+{
+ "true_max_on_data_eV": 0.13104555010795593,
+ "0.01": {
+  "median_bound_eV": 0.15646962821483612,
+  "max_bound_eV": 0.8212877511978149,
+  "ms_per_box": 8.7,
+  "heldout_coverage": 0.0
+ },
+ "0.03": {
+  "median_bound_eV": 0.20872226357460022,
+  "max_bound_eV": 1.2003239393234253,
+  "ms_per_box": 8.9,
+  "heldout_coverage": 0.0
+ },
+ "0.1": {
+  "median_bound_eV": 0.5629401206970215,
+  "max_bound_eV": 10.656305313110352,
+  "ms_per_box": 10.1,
+  "heldout_coverage": 0.0
+ },
+ "0.3": {
+  "median_bound_eV": 17.13117790222168,
+  "max_bound_eV": 83.88832092285156,
+  "ms_per_box": 10.9,
+  "heldout_coverage": 0.0
+ },
+ "1.0": {
+  "median_bound_eV": 436.276611328125,
+  "max_bound_eV": 917.7238159179688,
+  "ms_per_box": 12.3,
+  "heldout_coverage": 0.0005208333333333333
+ }
+}

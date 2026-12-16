@@ -1,0 +1,20 @@
+/usr/local/lib/python3.13/site-packages/torch/jit/_script.py:1488: DeprecationWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+{
+ "validation_max_dev_eV": 0.000244140625,
+ "r_eq": 0.9633999466896057,
+ "r_rep": 0.863,
+ "dense_turnover": null,
+ "certified_radius": 0.05,
+ "boxes": 4209,
+ "seconds": 142.1,
+ "E(0.05)-E_eq": 1730.052,
+ "E(0.1)-E_eq": 770.696,
+ "E(0.2)-E_eq": 277.441,
+ "E(0.3)-E_eq": 120.496,
+ "E(0.4)-E_eq": 54.051,
+ "E(0.5)-E_eq": 23.802,
+ "E(0.6)-E_eq": 9.933,
+ "E(0.7)-E_eq": 3.711,
+ "E(0.8)-E_eq": 1.066
+}

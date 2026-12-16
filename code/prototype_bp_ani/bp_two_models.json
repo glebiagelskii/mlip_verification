@@ -1,0 +1,35 @@
+[
+ {
+  "test": "BP dimer A vs B",
+  "interval": "both trained [1.5, 4.0]",
+  "lo_A": 1.5,
+  "hi_A": 4.0,
+  "eps_cert_meV": 23.599624633789062,
+  "max_dense_meV": 23.06532859802246,
+  "ratio": 1.0231644666797597,
+  "boxes": 500,
+  "seconds": 0.6
+ },
+ {
+  "test": "BP dimer A vs B",
+  "interval": "only A trained [1.0, 1.5]",
+  "lo_A": 1.0,
+  "hi_A": 1.5,
+  "eps_cert_meV": 15959.218978881836,
+  "max_dense_meV": 15958.608627319336,
+  "ratio": 1.0000382459133346,
+  "boxes": 100,
+  "seconds": 0.1
+ },
+ {
+  "test": "BP dimer A vs B",
+  "interval": "neither trained [0.6, 1.0]",
+  "lo_A": 0.6,
+  "hi_A": 1.0,
+  "eps_cert_meV": 33730.33142089844,
+  "max_dense_meV": 33730.19790649414,
+  "ratio": 1.0000039583048006,
+  "boxes": 80,
+  "seconds": 0.1
+ }
+]

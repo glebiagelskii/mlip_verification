@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# third-party code and large upstream files (fetch separately, see README)
+auto_LiRPA/
+nep_cpu_src/
+nepref
+nep89_*.txt
+Si_2022_NEP4_3body.txt
+# regenerated caches
+patch_data.pt
+*.tmp

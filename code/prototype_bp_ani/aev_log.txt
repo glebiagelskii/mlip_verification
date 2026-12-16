@@ -1,0 +1,21 @@
+/usr/local/lib/python3.13/site-packages/torch/jit/_script.py:1488: DeprecationWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/home/claude/ext/auto_LiRPA/auto_LiRPA/operators/base.py:493: UserWarning: Constant operand of node [96mBoundSub(name=/110, inputs=[/109, /1], perturbed=True)[0m has batch dimension. Please check your model implementation. Constant operands [93mSHOULD NOT[0m have batch dimension.
+  warnings.warn(f"Constant operand of node \033[96m{self}\033[0m has batch dimension. "
+O axis CROWN {"boxes": 1, "eps_cert_eV": 5039.54052734375, "median_box_bound_eV": 5039.54052734375, "max_at_random_points_eV": 0.7124444842338562, "seconds": 0.2}
+O pca CROWN {"boxes": 1, "eps_cert_eV": 4463.99072265625, "median_box_bound_eV": 4463.99072265625, "max_at_random_points_eV": 0.22857028245925903, "seconds": 0.12}
+O pca16 CROWN {"boxes": 16, "eps_cert_eV": 2974.92138671875, "median_box_bound_eV": 2304.892333984375, "max_at_random_points_eV": 0.6438109874725342, "seconds": 0.39}
+O pca128 CROWN {"boxes": 128, "eps_cert_eV": 1631.2828369140625, "median_box_bound_eV": 1251.74658203125, "max_at_random_points_eV": 0.14346444606781006, "seconds": 1.98}
+O pca1024 CROWN {"boxes": 1024, "eps_cert_eV": 884.017333984375, "median_box_bound_eV": 418.06787109375, "max_at_random_points_eV": 0.12090519070625305, "seconds": 13.1}
+/home/claude/ext/auto_LiRPA/auto_LiRPA/operators/base.py:493: UserWarning: Constant operand of node [96mBoundSub(name=/110, inputs=[/109, /1], perturbed=True)[0m has batch dimension. Please check your model implementation. Constant operands [93mSHOULD NOT[0m have batch dimension.
+  warnings.warn(f"Constant operand of node \033[96m{self}\033[0m has batch dimension. "
+H axis CROWN {"boxes": 1, "eps_cert_eV": 11566.3369140625, "median_box_bound_eV": 11566.3369140625, "max_at_random_points_eV": 0.7853260040283203, "seconds": 0.16}
+H pca CROWN {"boxes": 1, "eps_cert_eV": 15720.884765625, "median_box_bound_eV": 15720.884765625, "max_at_random_points_eV": 0.5023267269134521, "seconds": 0.14}
+H pca16 CROWN {"boxes": 16, "eps_cert_eV": 9899.21875, "median_box_bound_eV": 7339.14794921875, "max_at_random_points_eV": 0.24004878103733063, "seconds": 0.42}
+H pca128 CROWN {"boxes": 128, "eps_cert_eV": 6207.83056640625, "median_box_bound_eV": 3479.56005859375, "max_at_random_points_eV": 0.18426653742790222, "seconds": 2.73}
+H pca1024 CROWN {"boxes": 1024, "eps_cert_eV": 2897.713623046875, "median_box_bound_eV": 1320.4697265625, "max_at_random_points_eV": 0.08535531163215637, "seconds": 17.51}
+/home/claude/crown_mlip/aev_space.py:114: ResourceWarning: unclosed file <_io.TextIOWrapper name='aev_space.json' mode='w' encoding='utf-8'>
+  json.dump(out, open("aev_space.json", "w"), indent=1)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+O samples 15360 active dims 128 max diff on data (eV) 0.1287
+H samples 30720 active dims 128 max diff on data (eV) 0.0796
