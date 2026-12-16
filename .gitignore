@@ -10,3 +10,4 @@ Si_2022_NEP4_3body.txt
 # regenerated caches
 patch_data.pt
 *.tmp
+.DS_Store
